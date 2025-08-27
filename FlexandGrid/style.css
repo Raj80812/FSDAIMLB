@@ -1,0 +1,39 @@
+.container{
+    display:flex;
+    flex-direction: coloumn;
+    border: 1p solid red;
+    background-color: beige;
+
+}
+
+.child1{
+    border: 1px dotted chartreuse ;
+    background-color: rgb(31, 179, 31);
+    height: 200px;
+    width: 200px;
+
+}
+
+.child2{
+    border: 1px dotted rgb(49, 41, 135) ;
+    background-color: rgb(40, 130, 146);
+    height: 200px;
+    width: 200px;
+
+}
+
+.child3{
+    border: 1px dotted rgb(255, 0, 111) ;
+    background-color: black;
+    height: 200px;
+    width: 200px;
+
+}
+
+.child4{
+    border: 1px dotted chartreuse ;
+    background-color: rgb(220, 39, 39);
+    height: 200px;
+    width: 200px;
+
+}

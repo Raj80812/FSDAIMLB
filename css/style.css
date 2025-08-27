@@ -1,0 +1,35 @@
+÷
+p{
+  background-color: rgb(125, 38, 138);  
+  color: rgb(255, 196, 243);
+}
+
+/* #para1 {
+    color: rgb(197, 159, 103);
+}
+
+#para2 {
+   color: rgb(30, 90, 210);
+} */
+
+div~p {
+  background-color: rgb(25, 152, 80);
+}
+
+P:hover{
+  background-color: azure;
+  font-size: small;
+  
+}
+p::after{
+  background-color: blanchedalmond;
+  content: "Raj singh";
+}
+
+p::selection{
+  background-color: rgb(159, 127, 255);
+}
+
+p:nth-child() {
+  background-color: black;
+}
